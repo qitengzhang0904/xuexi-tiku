@@ -1,0 +1,10 @@
+{
+  "name": "xuexi-tiku",
+  "version": "2.1.0",
+  "private": true,
+  "description": "《学习题库》v2.1 护理刷题与模拟考试",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  }
+}

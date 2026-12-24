@@ -1,0 +1,10 @@
+# 数据目录：含 41 个真实账号、密码哈希、学习记录、内部题库与备份，绝不上传
+data/
+
+# 数据库及运行临时文件（双保险，防止 data 目录外误放）
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+.DS_Store
+Thumbs.db
