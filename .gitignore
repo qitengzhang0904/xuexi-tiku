@@ -8,3 +8,6 @@ data/
 node_modules/
 .DS_Store
 Thumbs.db
+
+# 本地工作记忆与身份文件，不入库
+.workbuddy/
